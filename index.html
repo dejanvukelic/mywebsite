@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Favicon Configuration -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#04060f" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Dejan Vukelić - Experienced Fullstack Developer specializing in PHP/Laravel, Vue.js, React, Next.js. Expert in e-commerce solutions, system integration, and mobile app development with 7+ years of experience." />
+  <meta name="author" content="Dejan Vukelić" />
+  <meta name="keywords"
+    content="Dejan Vukelić, Fullstack Developer, PHP Developer, Laravel Developer, Vue.js Developer, React Developer, Next.js, E-commerce Development, System Integration, Mobile App Development, JavaScript, MySQL, AWS, DigitalOcean, API Development, Web Development Serbia, Backend Developer, Frontend Developer" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="English" />
+  <meta name="revisit-after" content="7 days" />
+  <meta name="distribution" content="global" />
+  <meta name="rating" content="general" />
+
+  <!-- Structured Data for Rich Snippets -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Dejan Vukelić",
+      "jobTitle": "Fullstack Developer",
+      "description": "Experienced Fullstack Developer specializing in PHP/Laravel, Vue.js, React, and Next.js with expertise in e-commerce solutions and system integration",
+      "url": "https://dejan.page/",
+      "sameAs": [
+        "https://linkedin.com/in/dejan-vukelic/",
+        "https://github.com/dejanvukelic"
+      ],
+      "knowsAbout": [
+        "PHP", "Laravel", "Vue.js", "React", "Next.js", "JavaScript", "MySQL", "E-commerce Development", "System Integration", "Mobile App Development", "AWS", "API Development"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "DEVTECH - group.one"
+      },
+      "alumniOf": {
+        "@type": "Organization",
+        "name": "Levi9"
+      }
+    }
+    </script>
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dejan.page/" />
+  <meta property="og:title" content="Dejan Vukelić - Experienced Fullstack Developer | PHP, Laravel, Vue.js, React" />
+  <meta property="og:description"
+    content="Experienced Fullstack Developer with 7+ years in web development. Specializing in PHP/Laravel, Vue.js, React, e-commerce solutions, and system integration. Available for freelance projects." />
+  <meta property="og:image" content="https://dejan.page/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Dejan Vukelić - Fullstack Developer Portfolio" />
+  <meta property="og:site_name" content="Dejan Vukelić Portfolio" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://dejan.page/" />
+  <meta property="twitter:title"
+    content="Dejan Vukelić - Experienced Fullstack Developer | PHP, Laravel, Vue.js, React" />
+  <meta property="twitter:description"
+    content="Experienced Fullstack Developer with 7+ years in web development. Specializing in PHP/Laravel, Vue.js, React, e-commerce solutions, and system integration." />
+  <meta property="twitter:image" content="https://dejan.page/og-image.jpg" />
+  <meta property="twitter:image:alt" content="Dejan Vukelić - Fullstack Developer Portfolio" />
+  <meta property="twitter:creator" content="@dejanvukelic" />
+
+  <!-- Additional SEO Meta Tags -->
+  <meta name="geo.region" content="RS" />
+  <meta name="geo.country" content="Serbia" />
+  <meta name="ICBM" content="44.7866, 20.4489" />
+  <meta name="DC.title" content="Dejan Vukelić - Fullstack Developer" />
+  <meta name="DC.creator" content="Dejan Vukelić" />
+  <meta name="DC.subject" content="Web Development, Fullstack Development, PHP, Laravel, Vue.js, React" />
+  <meta name="DC.description" content="Professional portfolio of Dejan Vukelić, experienced fullstack developer" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://dejan.page/" />
+
+  <!-- Google Fonts: Space Grotesk + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Preload critical fonts for performance -->
+  <link rel="preload" href="/src/assets/fonts/inter-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/src/assets/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- DNS prefetch for external resources -->
+  <link rel="dns-prefetch" href="//formspree.io">
+
+  <!-- Critical CSS for above-the-fold content -->
+  <style>
+    body {
+      background: #04060f;
+      margin: 0;
+    }
+    #app {
+      min-height: 100vh;
+      background: #04060f;
+    }
+    .hero-loading {
+      background: #04060f;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-text {
+      color: white;
+      font-family: "Space Grotesk", system-ui, sans-serif;
+      font-size: clamp(2rem, 5vw, 4rem);
+      font-weight: 700;
+      text-align: center;
+      opacity: 0;
+      animation: fadeInFast 0.6s ease-out 0.1s forwards;
+    }
+    @keyframes fadeInFast {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+
+  <title>Dejan Vukelić - Experienced Fullstack Developer | PHP, Laravel, Vue.js, React | Portfolio</title>
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

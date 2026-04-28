@@ -1,0 +1,58 @@
+{
+    "name": "dejan-portfolio",
+    "version": "1.0.0",
+    "description": "Modern portfolio website built with Vue.js 3, Vite, and Tailwind CSS",
+    "type": "module",
+    "homepage": "https://dejan.page",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/dejanvukelic/mywebsite.git"
+    },
+    "bugs": {
+        "url": "https://github.com/dejanvukelic/mywebsite/issues"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "build:prod": "vite build --mode production",
+        "typecheck": "vue-tsc --noEmit",
+        "preview": "vite preview",
+        "serve": "vite preview --port 3000",
+        "clean": "rimraf dist",
+        "build:clean": "npm run clean && npm run build",
+        "analyze": "vite build --mode analyze",
+        "lint": "eslint src --ext .vue,.js,.jsx,.ts,.tsx",
+        "lint:fix": "eslint src --ext .vue,.js,.jsx,.ts,.tsx --fix",
+        "format": "prettier --write src/**/*.{vue,js,jsx,ts,tsx,css,md}"
+    },
+    "dependencies": {
+        "vue": "^3.4.15"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-vue": "^5.0.3",
+        "@vue/eslint-config-prettier": "^9.0.0",
+        "@types/node": "^22.15.3",
+        "autoprefixer": "^10.4.17",
+        "eslint": "^8.57.0",
+        "eslint-plugin-vue": "^9.20.1",
+        "postcss": "^8.4.33",
+        "prettier": "^3.2.5",
+        "rimraf": "^6.0.1",
+        "tailwindcss": "^3.4.1",
+        "terser": "^5.42.0",
+        "typescript": "^5.8.3",
+        "vite": "^5.0.12",
+        "vue-tsc": "^2.2.12"
+    },
+    "keywords": [
+        "portfolio",
+        "vue",
+        "vite",
+        "tailwindcss",
+        "fullstack",
+        "react",
+        "developer"
+    ],
+    "author": "Dejan Vukelić",
+    "license": "MIT"
+}
