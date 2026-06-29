@@ -8,7 +8,7 @@ const portfolio: PortfolioItem[] = [
     url: 'https://neodata.rs',
     urlText: 'Visit neodata.rs',
     type: 'E-commerce',
-    tech: 'PHP, Laravel, Inertia.js, SSR, Vue.js, MySQL, Payment Integration',
+    tech: 'PHP, Laravel, Inertia.js, SSR, Vue, MySQL, Payment Integration',
   },
   {
     name: 'Najnovije Vesti Srbija',
@@ -26,7 +26,7 @@ const portfolio: PortfolioItem[] = [
     url: 'www.sportske.net',
     urlText: 'Visit sportske.net',
     type: 'Website',
-    tech: 'PHP, Laravel, PhotonCMS, MySQL, Vue.js, Varnish',
+    tech: 'PHP, Laravel, PhotonCMS, MySQL, Vue, Varnish',
   },
   {
     name: 'Overnight.rs',
@@ -35,7 +35,7 @@ const portfolio: PortfolioItem[] = [
     url: 'https://overnight.rs',
     urlText: 'Visit overnight.rs',
     type: 'E-commerce',
-    tech: 'PHP, Laravel, Inertia.js, SSR, Vue.js, MySQL, Payment Integration',
+    tech: 'PHP, Laravel, Inertia.js, SSR, Vue, MySQL, Payment Integration',
   },
   {
     name: 'MTEL Austria',
@@ -44,7 +44,7 @@ const portfolio: PortfolioItem[] = [
     url: 'www.mtel.at',
     urlText: 'Visit mtel.at',
     type: 'Website',
-    tech: 'PHP, Laravel, PhotonCMS, MySQL, Vue.js',
+    tech: 'PHP, Laravel, PhotonCMS, MySQL, Vue',
   },
   {
     name: 'MTEL GLOBAL',
@@ -53,7 +53,16 @@ const portfolio: PortfolioItem[] = [
     url: 'www.mtel.global',
     urlText: 'Visit mtel.global',
     type: 'Website',
-    tech: 'PHP, Laravel, PhotonCMS, MySQL, Vue.js',
+    tech: 'PHP, Laravel, PhotonCMS, MySQL, Vue',
+  },
+  {
+    name: 'RadioBox.live',
+    description:
+      'Global online radio directory with search by country, genre, and language, featuring a world map of stations, popular charts ranked by listener activity, and instant streaming across thousands of live radio streams',
+    url: 'https://radiobox.live',
+    urlText: 'Visit radiobox.live',
+    type: 'Website',
+    tech: 'PHP, Laravel, Node.js, Vue, MySQL',
   },
   {
     name: 'Radio Televizija Srbije',

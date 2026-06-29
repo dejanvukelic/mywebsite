@@ -10,7 +10,7 @@ I am Dejan Vukelic, a Fullstack Developer from Serbia with years of experience b
 
 I work mainly with:
 - PHP and Laravel
-- Vue.js and React
+- Vue and React
 - MySQL and Redis
 - Docker and cloud platforms (AWS, DigitalOcean, Cloudflare)
 

@@ -14,10 +14,19 @@ RewriteRule ^ /%1%2 [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
 RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
-# Handle Vue.js routing (SPA)
+# Handle Vue routing (SPA)
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule . /index.html [L]
+
+# Never cache HTML or the kill-switch service worker (avoids stale SW updates)
+<FilesMatch "^(index\.html|sw\.js)$">
+    <IfModule mod_headers.c>
+        Header set Cache-Control "no-store, no-cache, must-revalidate"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </IfModule>
+</FilesMatch>
 
 # Security Headers
 <IfModule mod_headers.c>

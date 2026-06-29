@@ -17,7 +17,7 @@
               Full Stack Development
             </h3>
             <p class="text-white/40 text-sm leading-relaxed">
-              Building complete web applications using PHP/Laravel, Vue.js/React, and Next.js with MySQL,
+              Building complete web applications using PHP/Laravel, Vue/React, and Next.js with MySQL,
               RESTful APIs, and seamless frontend-backend integration.
             </p>
           </div>

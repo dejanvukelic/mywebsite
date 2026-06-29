@@ -11,7 +11,7 @@ const experience: ExperienceItem[] = [
       'As part of a development team, I contributed to enhancing a customer portal for hosting services (shared hosting, VPS, and one-click application deployments).',
     responsibilities:
       'Working on various control panels such as Plesk, DirectAdmin, and cPanel, enabling efficient management of hosting services and other services like domains, email, etc.',
-    technologies: 'Vue.js, PHP, Inertia.js, Kubernetes, Grafana, MySQL, Plesk, DirectAdmin, cPanel, CRM systems',
+    technologies: 'Vue, PHP, Inertia.js, Kubernetes, Grafana, MySQL, Plesk, DirectAdmin, cPanel, CRM systems',
   },
   {
     title: 'React Developer - Real Estate Experience Software',
@@ -55,7 +55,7 @@ const experience: ExperienceItem[] = [
     projects:
       'Major projects include MTEL Austria (MTEL.AT), Sportske.net (Sportske.net), MTEL Global (Mtel.global) and working on improvements for PhotonCMS',
     technologies:
-      'PHP, MySQL, Vue.js, jQuery, Git, CloudFlare, Laravel, Laravel Forge, HTML, CSS, JS, Bootstrap, PhotonCMS',
+      'PHP, MySQL, Vue, jQuery, Git, CloudFlare, Laravel, Laravel Forge, HTML, CSS, JS, Bootstrap, PhotonCMS',
   },
   {
     title: 'PHP Software Developer',

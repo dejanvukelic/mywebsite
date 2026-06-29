@@ -65,9 +65,8 @@
               <div class="mt-2 term-comment">{</div>
               <div class="pl-4"><span class="term-key">"name"</span><span class="term-comment">: </span><span class="term-str">"Dejan Vukelić"</span><span class="term-comment">,</span></div>
               <div class="pl-4"><span class="term-key">"role"</span><span class="term-comment">: </span><span class="term-str">"Fullstack Developer"</span><span class="term-comment">,</span></div>
-              <div class="pl-4"><span class="term-key">"experience"</span><span class="term-comment">: </span><span class="term-num">7</span><span class="term-comment">,  // years</span></div>
               <div class="pl-4"><span class="term-key">"stack"</span><span class="term-comment">: [</span></div>
-              <div class="pl-8"><span class="term-str">"PHP"</span><span class="term-comment">, </span><span class="term-str">"Laravel"</span><span class="term-comment">, </span><span class="term-str">"Vue.js"</span><span class="term-comment">,</span></div>
+              <div class="pl-8"><span class="term-str">"PHP"</span><span class="term-comment">, </span><span class="term-str">"Laravel"</span><span class="term-comment">, </span><span class="term-str">"Vue"</span><span class="term-comment">,</span></div>
               <div class="pl-8"><span class="term-str">"React"</span><span class="term-comment">, </span><span class="term-str">"Docker"</span><span class="term-comment">, </span><span class="term-str">"MySQL"</span></div>
               <div class="pl-4"><span class="term-comment">],</span></div>
               <div class="pl-4"><span class="term-key">"location"</span><span class="term-comment">: </span><span class="term-str">"Serbia"</span><span class="term-comment">,</span></div>
@@ -88,7 +87,7 @@
           <div class="dark-panel p-6 rounded-xl border-t-2" style="border-top-color:#6366f1">
             <h4 class="font-grotesk text-white font-semibold text-lg mb-3">Web Development</h4>
             <p class="text-white/40 text-sm leading-relaxed">
-              Building modern web applications with Vue.js and Laravel, focusing on creating smooth user
+              Building modern web applications with Vue and Laravel, focusing on creating smooth user
               experiences and efficient backend solutions.
             </p>
           </div>

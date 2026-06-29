@@ -9,7 +9,7 @@ export const backendSkills: Skill[] = [
 ]
 
 export const frontendSkills: Skill[] = [
-  { name: 'Vue.js' },
+  { name: 'Vue' },
   { name: 'React' },
   { name: 'JavaScript' },
   { name: 'Next.js' },

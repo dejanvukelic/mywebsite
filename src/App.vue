@@ -86,7 +86,10 @@
             <div class="stat-card flex-1 lg:flex-none flex items-center gap-3">
               <div>
                 <div class="font-mono text-cyan-accent text-xs tracking-widest mb-1">// latest_projects</div>
-                <a href="https://overnight.rs" target="_blank" class="block font-mono text-white text-sm font-medium hover:text-cyan-accent transition-colors duration-200">overnight.rs</a>
+                <a href="https://radiobox.live" target="_blank" class="block font-mono text-white text-sm font-medium hover:text-cyan-accent transition-colors duration-200">radiobox.live</a>
+                <div class="font-mono text-white/35 text-xs mb-2">Online radio directory</div>
+
+                <a href="https://overnight.rs" target="_blank" class="block font-mono text-white/80 text-sm font-medium hover:text-cyan-accent transition-colors duration-200">overnight.rs</a>
                 <div class="font-mono text-white/35 text-xs mb-2">E-commerce platform</div>
 
                 <a href="https://neodata.rs" target="_blank" class="block font-mono text-white/80 text-sm font-medium hover:text-cyan-accent transition-colors duration-200">neodata.rs</a>
@@ -118,7 +121,7 @@
     <footer class="border-t border-white/5 text-white text-center py-8" role="contentinfo">
       <div class="max-w-7xl mx-auto px-4 sm:px-8">
         <div class="font-mono text-white/30 text-xs mb-5 tracking-widest">
-          &copy; {{ new Date().getFullYear() }} Dejan Vukelić - built with Vue.js + Tailwind
+          &copy; {{ new Date().getFullYear() }} Dejan Vukelić - built with Vue + Tailwind
         </div>
         <nav class="flex flex-col sm:flex-row justify-center gap-3 items-center" aria-label="Social media links">
           <a href="https://linkedin.com/in/dejan-vukelic/" target="_blank"
