@@ -17,8 +17,7 @@
               Full Stack Development
             </h3>
             <p class="text-white/40 text-sm leading-relaxed">
-              Building complete web applications using PHP/Laravel, Vue/React, and Next.js with MySQL,
-              RESTful APIs, and seamless frontend-backend integration.
+              Web applications with PHP/Laravel, Vue or React, Next.js, MySQL, and REST APIs.
             </p>
           </div>
           <div class="mt-auto font-mono text-indigo-accent/40 text-xs">php artisan make:app</div>
@@ -32,8 +31,8 @@
               E-commerce Solutions
             </h3>
             <p class="text-white/40 text-sm leading-relaxed">
-              Developing comprehensive e-commerce platforms with automatic price updates, payment integration,
-              inventory management, and multi-category product catalogs.
+              Shops with automatic price updates, payment integration, inventory, and catalogs across
+              several product categories.
             </p>
           </div>
           <div class="mt-auto font-mono text-cyan-accent/40 text-xs">npm run checkout:init</div>
@@ -47,8 +46,8 @@
               System Integration
             </h3>
             <p class="text-white/40 text-sm leading-relaxed">
-              Connecting services and platforms seamlessly - Google Workspace, Microsoft Exchange, payment
-              gateways, and third-party APIs into unified business solutions.
+              Google Workspace, Microsoft Exchange, payment gateways, and third-party APIs connected to
+              the rest of a business system.
             </p>
           </div>
           <div class="mt-auto font-mono text-green-accent/40 text-xs">docker-compose up --build</div>
@@ -62,8 +61,7 @@
               Mobile Applications
             </h3>
             <p class="text-white/40 text-sm leading-relaxed">
-              Cross-platform mobile apps for iOS and Android with live streaming, push notifications,
-              real-time updates, and offline functionality.
+              iOS and Android apps with live streaming, push notifications, live updates, and offline use.
             </p>
           </div>
           <div class="mt-auto font-mono text-indigo-accent/40 text-xs">ionic build --prod</div>

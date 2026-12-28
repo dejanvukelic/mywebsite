@@ -65,8 +65,8 @@
             </h1>
 
             <p class="text-white/50 text-lg max-w-xl mb-10 leading-relaxed">
-              Passionate about building digital solutions that scale. I combine multiple technologies to create
-              elegant, user-focused applications - from backend APIs to polished UIs.
+              I build web apps, APIs, and mobile clients, mainly with PHP/Laravel, Vue, and React.
+              Recent work includes radiobox.live, overnight.rs, and neodata.rs.
             </p>
 
             <div class="flex flex-col sm:flex-row gap-4">

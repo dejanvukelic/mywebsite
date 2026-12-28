@@ -4,7 +4,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Neodata.rs',
     description:
-      'Comprehensive e-commerce platform with automatic price updates, shopping cart, and extensive product catalog across multiple categories',
+      'E-commerce shop with automatic price updates, a shopping cart, and a catalog across several product categories.',
     url: 'https://neodata.rs',
     urlText: 'Visit neodata.rs',
     type: 'E-commerce',
@@ -22,7 +22,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Sportske.net',
     description:
-      'Comprehensive sports news portal featuring real-time match updates, live scores, player statistics, team rankings, and breaking sports news with advanced caching for high-traffic performance.',
+      'Sports news site with live scores, match updates, player statistics, team rankings, and Varnish caching for busy match days.',
     url: 'www.sportske.net',
     urlText: 'Visit sportske.net',
     type: 'Website',
@@ -31,7 +31,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Overnight.rs',
     description:
-      'Comprehensive e-commerce platform with automatic price updates, shopping cart, and integration with Ananas.rs and other services.',
+      'E-commerce shop with automatic price updates, a shopping cart, and a connection to Ananas.rs and other services.',
     url: 'https://overnight.rs',
     urlText: 'Visit overnight.rs',
     type: 'E-commerce',
@@ -49,7 +49,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'MTEL GLOBAL',
     description:
-      'International telecommunications platform offering global roaming services, international calling plans, corporate solutions, and multi-language support for diverse markets',
+      'Telecom site for international roaming, calling plans, and corporate offers, with more than one language.',
     url: 'www.mtel.global',
     urlText: 'Visit mtel.global',
     type: 'Website',
@@ -58,7 +58,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'RadioBox.live',
     description:
-      'Global online radio directory with search by country, genre, and language, featuring a world map of stations, popular charts ranked by listener activity, and instant streaming across thousands of live radio streams',
+      'Online radio directory. Search stations by country, genre, and language, browse a world map, see charts ranked by listener activity, and play live streams.',
     url: 'https://radiobox.live',
     urlText: 'Visit radiobox.live',
     type: 'Website',
@@ -67,7 +67,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Radio Televizija Srbije',
     description:
-      'National public broadcaster mobile app serving millions of users with live TV streaming, news updates, program guides, video on demand, and offline content downloading capabilities',
+      'Mobile app for Radio Television of Serbia with live TV, news, a program guide, video on demand, and offline downloads.',
     url: 'https://play.google.com/store/apps/details?id=rs.rts',
     urlText: 'Available on App Stores',
     type: 'Mobile App',
@@ -76,7 +76,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'LKL Live Score Notifications',
     description:
-      'Real-time basketball scoring system for Lithuanian Basketball League featuring live match tracking, player statistics, team standings, push notifications, and comprehensive season analytics',
+      'Live scores, player statistics, team standings, and push notifications for the Lithuanian Basketball League.',
     url: 'https://play.google.com/store/apps/details?id=com.lkl.app',
     urlText: 'Available on App Stores',
     type: 'Mobile App',
@@ -85,7 +85,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Dunav Televizija',
     description:
-      'Regional media platform featuring live TV streaming, program schedules, news content, video archives, social media integration, and audience interaction features',
+      'Website for Dunav Televizija with live TV, program schedules, news, and a video archive.',
     url: 'www.dunavtelevizija.rs',
     urlText: 'Visit dunavtelevizija.rs',
     type: 'Website',
@@ -94,7 +94,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Insajder.net',
     description:
-      'Advanced news aggregation mobile app featuring personalized news feeds, push notifications, offline reading, social sharing, comment system, and multi-category content filtering',
+      'News app for Insajder.net with a news feed, push notifications, offline reading, sharing, and comments.',
     url: 'https://play.google.com/store/apps/details?id=io.mediaworks.android.insajder',
     urlText: 'Available on App Stores',
     type: 'Mobile App',
@@ -103,7 +103,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'SAT HUB',
     description:
-      'Multi-platform news application with real-time content syndication, video streaming, image galleries, breaking news alerts, and cross-platform content synchronization',
+      'News app with video, image galleries, and breaking news alerts.',
     url: 'https://play.google.com/store/apps/details?id=io.mediaworks.android.satmedia&hl=en&gl=US&pli=1',
     urlText: 'Available on App Stores',
     type: 'Mobile App',
@@ -112,7 +112,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Betsafe-LKL Basketball App',
     description:
-      'Professional sports betting integration app featuring live basketball scores, real-time odds, match predictions, player statistics, and secure payment processing for sponsored content',
+      'LKL basketball app with live scores, odds, match predictions, and player statistics.',
     url: 'https://play.google.com/store/apps/details?id=com.betsafe.lkl',
     urlText: 'Available on App Stores',
     type: 'Mobile App',
@@ -121,7 +121,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: 'Cork City FC',
     description:
-      'Professional football club mobile app featuring live match updates, player profiles, fixture schedules, ticket booking, fan engagement tools, and match highlights with social media integration',
+      'Club app for Cork City FC with live match updates, player profiles, fixtures, tickets, and highlights.',
     url: 'https://play.google.com/store/apps/details?id=io.appworks.corkcity',
     urlText: 'Available on App Stores',
     type: 'Mobile App',
@@ -130,7 +130,7 @@ const portfolio: PortfolioItem[] = [
   {
     name: "McDonald's Promotional Game",
     description:
-      'Interactive promotional game integrated within mobile app featuring reward systems, coupon generation, user progress tracking, leaderboards, and gamification elements for customer engagement',
+      'Promotional games inside the McDonald\'s app. Players finish a short game and get a coupon.',
     url: 'https://drive.google.com/file/d/1SSk1exVLmHu1y8exOsaCL15RkknzhoeK/view',
     urlText: 'See Game Demo',
     type: 'In App Game',

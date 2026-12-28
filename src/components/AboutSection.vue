@@ -14,12 +14,12 @@
         <div class="reveal-on-scroll">
           <h3 class="font-grotesk text-2xl font-semibold text-white mb-5">Hello, I'm Dejan Vukelić</h3>
           <p class="text-white/50 text-base leading-relaxed mb-5">
-            I'm passionate about creating meaningful digital solutions. I enjoy turning complex problems
-            into elegant, user-friendly applications.
+            I'm a fullstack developer from Serbia. I work on web apps, APIs, and integrations, mainly
+            with PHP/Laravel, Vue, and React.
           </p>
           <p class="text-white/50 text-base leading-relaxed mb-5">
-            I like to combine multiple technologies to create something new and useful, optimize existing
-            solutions and improve user experience.
+            I also maintain and extend existing systems, including shop platforms and service
+            integrations.
           </p>
           <p class="text-white/50 text-base leading-relaxed mb-8">
             In my free time I like to watch movies, listen to music and play with Raspberry Pi and Orange Pi
@@ -30,22 +30,22 @@
             <div class="dark-panel p-4 flex items-start gap-3 rounded-xl">
               <span class="text-indigo-accent font-mono text-xs mt-0.5 shrink-0">[01]</span>
               <div>
-                <div class="text-white font-semibold text-sm mb-1">Problem Solving</div>
-                <div class="text-white/40 text-sm">Passionate about finding elegant solutions to complex challenges</div>
+                <div class="text-white font-semibold text-sm mb-1">Stack</div>
+                <div class="text-white/40 text-sm">PHP, Laravel, Vue, and React</div>
               </div>
             </div>
             <div class="dark-panel p-4 flex items-start gap-3 rounded-xl">
               <span class="text-cyan-accent font-mono text-xs mt-0.5 shrink-0">[02]</span>
               <div>
-                <div class="text-white font-semibold text-sm mb-1">Continuous Learning</div>
-                <div class="text-white/40 text-sm">Always exploring new technologies and best practices</div>
+                <div class="text-white font-semibold text-sm mb-1">Work</div>
+                <div class="text-white/40 text-sm">E-commerce shops, hosting portals, and news and sports apps</div>
               </div>
             </div>
             <div class="dark-panel p-4 flex items-start gap-3 rounded-xl">
               <span class="text-green-accent font-mono text-xs mt-0.5 shrink-0">[03]</span>
               <div>
-                <div class="text-white font-semibold text-sm mb-1">User-Focused Development</div>
-                <div class="text-white/40 text-sm">Creating intuitive and accessible digital experiences</div>
+                <div class="text-white font-semibold text-sm mb-1">Side projects</div>
+                <div class="text-white/40 text-sm">Small projects and services on Raspberry Pi and Orange Pi boards</div>
               </div>
             </div>
           </div>
@@ -87,15 +87,14 @@
           <div class="dark-panel p-6 rounded-xl border-t-2" style="border-top-color:#6366f1">
             <h4 class="font-grotesk text-white font-semibold text-lg mb-3">Web Development</h4>
             <p class="text-white/40 text-sm leading-relaxed">
-              Building modern web applications with Vue and Laravel, focusing on creating smooth user
-              experiences and efficient backend solutions.
+              I build Vue and Laravel apps, including the group.one hosting customer portal.
             </p>
           </div>
           <div class="dark-panel p-6 rounded-xl border-t-2" style="border-top-color:#22d3ee">
             <h4 class="font-grotesk text-white font-semibold text-lg mb-3">System Integration</h4>
             <p class="text-white/40 text-sm leading-relaxed">
-              Working on connecting different services and platforms, making them work together seamlessly
-              to create better user experiences.
+              I connect Google Workspace, Microsoft Exchange, payment gateways, and hosting panels such as
+              Plesk and cPanel.
             </p>
           </div>
         </div>
