@@ -4,7 +4,7 @@ const experience: ExperienceItem[] = [
   {
     title: 'Fullstack Developer',
     company: 'DEVTECH - group.one',
-    period: '2023 - Current',
+    period: 'Jun 2024 – present',
     description:
       'I work at Devtech on the group.one hosting customer portal. group.one sells hosting and related services to customers across Europe.',
     details:
@@ -16,7 +16,7 @@ const experience: ExperienceItem[] = [
   {
     title: 'React Developer - Real Estate Experience Software',
     company: 'Levi9 | HQO',
-    period: '2023',
+    period: 'Dec 2023 – May 2024',
     description:
       'I led frontend work on a smart home app that talks to Ecobee thermostats and Lutron devices.',
     responsibilities:
@@ -26,7 +26,7 @@ const experience: ExperienceItem[] = [
   {
     title: 'React / Next.js Developer',
     company: 'Levi9 | Talpa Publishing',
-    period: '2022 - 2023',
+    period: 'Jan 2023 – Oct 2023',
     description:
       'I worked on Kijk.nl as a React and Next.js developer.',
     details:
@@ -36,7 +36,7 @@ const experience: ExperienceItem[] = [
   {
     title: 'PHP Software Developer - GetOfficeApp',
     company: 'Levi9 | HQO',
-    period: '2021 - 2022',
+    period: 'Sep 2021 – Dec 2022',
     description:
       'I worked on GetOfficeApp for office booking.',
     details:
@@ -45,9 +45,9 @@ const experience: ExperienceItem[] = [
     technologies: 'PHP, Laravel, AWS, Google Workspace API, Microsoft Exchange, MySQL, Redis, Docker',
   },
   {
-    title: 'PHP Backend Developer',
+    title: 'PHP Software Developer',
     company: 'Orange Hill Development',
-    period: '2020 - 2021',
+    period: 'Sep 2020 – Sep 2021',
     description:
       "I built sites on the company's PhotonCMS.",
     responsibilities:
@@ -60,7 +60,7 @@ const experience: ExperienceItem[] = [
   {
     title: 'PHP Software Developer',
     company: 'MediaWorks d.o.o',
-    period: '2017 - 2020',
+    period: 'Apr 2016 – Sep 2020',
     description:
       'I developed the MediaWorks platform used by clients such as Radio Television of Serbia.',
     achievements:

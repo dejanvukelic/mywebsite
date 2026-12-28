@@ -27,7 +27,7 @@ export const infrastructureSkills: Skill[] = [
   { name: 'Docker' },
   { name: 'AWS' },
   { name: 'DigitalOcean' },
-  { name: 'Herzner' },
+  { name: 'Hetzner' },
   { name: 'Oracle Cloud' },
   { name: 'Cloudflare' },
   { name: 'Firebase' },

@@ -15,15 +15,9 @@
 
   <!-- SEO Meta Tags -->
   <meta name="description"
-    content="Dejan Vukelić - Experienced Fullstack Developer specializing in PHP/Laravel, Vue, React, Next.js. Expert in e-commerce solutions, system integration, and mobile app development with 7+ years of experience." />
+    content="Fullstack developer in Belgrade. Builds web apps, APIs, and mobile clients with PHP/Laravel, Vue, and React. Working since 2016." />
   <meta name="author" content="Dejan Vukelić" />
-  <meta name="keywords"
-    content="Dejan Vukelić, Fullstack Developer, PHP Developer, Laravel Developer, Vue Developer, React Developer, Next.js, E-commerce Development, System Integration, Mobile App Development, JavaScript, MySQL, AWS, DigitalOcean, API Development, Web Development Serbia, Backend Developer, Frontend Developer" />
   <meta name="robots" content="index, follow" />
-  <meta name="language" content="English" />
-  <meta name="revisit-after" content="7 days" />
-  <meta name="distribution" content="global" />
-  <meta name="rating" content="general" />
 
   <!-- Structured Data for Rich Snippets -->
   <script type="application/ld+json">
@@ -32,8 +26,13 @@
       "@type": "Person",
       "name": "Dejan Vukelić",
       "jobTitle": "Fullstack Developer",
-      "description": "Experienced Fullstack Developer specializing in PHP/Laravel, Vue, React, and Next.js with expertise in e-commerce solutions and system integration",
+      "description": "Fullstack developer in Belgrade. Builds web apps, APIs, and mobile clients with PHP/Laravel, Vue, and React.",
       "url": "https://dejan.page/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Belgrade",
+        "addressCountry": "RS"
+      },
       "sameAs": [
         "https://linkedin.com/in/dejan-vukelic/",
         "https://github.com/dejanvukelic"
@@ -55,9 +54,9 @@
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://dejan.page/" />
-  <meta property="og:title" content="Dejan Vukelić - Experienced Fullstack Developer | PHP, Laravel, Vue, React" />
+  <meta property="og:title" content="Dejan Vukelić | Fullstack Developer" />
   <meta property="og:description"
-    content="Experienced Fullstack Developer with 7+ years in web development. Specializing in PHP/Laravel, Vue, React, e-commerce solutions, and system integration. Available for freelance projects." />
+    content="Fullstack developer in Belgrade. Builds web apps, APIs, and mobile clients with PHP/Laravel, Vue, and React. Working since 2016." />
   <meta property="og:image" content="https://dejan.page/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -68,22 +67,12 @@
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
   <meta property="twitter:url" content="https://dejan.page/" />
-  <meta property="twitter:title"
-    content="Dejan Vukelić - Experienced Fullstack Developer | PHP, Laravel, Vue, React" />
+  <meta property="twitter:title" content="Dejan Vukelić | Fullstack Developer" />
   <meta property="twitter:description"
-    content="Experienced Fullstack Developer with 7+ years in web development. Specializing in PHP/Laravel, Vue, React, e-commerce solutions, and system integration." />
+    content="Fullstack developer in Belgrade. Builds web apps, APIs, and mobile clients with PHP/Laravel, Vue, and React. Working since 2016." />
   <meta property="twitter:image" content="https://dejan.page/og-image.jpg" />
   <meta property="twitter:image:alt" content="Dejan Vukelić - Fullstack Developer Portfolio" />
   <meta property="twitter:creator" content="@dejanvukelic" />
-
-  <!-- Additional SEO Meta Tags -->
-  <meta name="geo.region" content="RS" />
-  <meta name="geo.country" content="Serbia" />
-  <meta name="ICBM" content="44.7866, 20.4489" />
-  <meta name="DC.title" content="Dejan Vukelić - Fullstack Developer" />
-  <meta name="DC.creator" content="Dejan Vukelić" />
-  <meta name="DC.subject" content="Web Development, Fullstack Development, PHP, Laravel, Vue, React" />
-  <meta name="DC.description" content="Professional portfolio of Dejan Vukelić, experienced fullstack developer" />
 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://dejan.page/" />
@@ -92,10 +81,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Preload critical fonts for performance -->
-  <link rel="preload" href="/src/assets/fonts/inter-500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/src/assets/fonts/inter-700.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- DNS prefetch for external resources -->
   <link rel="dns-prefetch" href="//formspree.io">
@@ -110,33 +95,93 @@
       min-height: 100vh;
       background: #04060f;
     }
-    .hero-loading {
-      background: #04060f;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .hero-text {
-      color: white;
+    .seo-fallback {
+      max-width: 48rem;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+      color: #e5e7eb;
       font-family: "Space Grotesk", system-ui, sans-serif;
-      font-size: clamp(2rem, 5vw, 4rem);
-      font-weight: 700;
-      text-align: center;
-      opacity: 0;
-      animation: fadeInFast 0.6s ease-out 0.1s forwards;
+      line-height: 1.6;
     }
-    @keyframes fadeInFast {
-      from { opacity: 0; transform: translateY(20px); }
-      to   { opacity: 1; transform: translateY(0); }
+    .seo-fallback h1,
+    .seo-fallback h2,
+    .seo-fallback h3 {
+      color: #fff;
+      line-height: 1.2;
+    }
+    .seo-fallback a {
+      color: #818cf8;
     }
   </style>
 
-  <title>Dejan Vukelić - Experienced Fullstack Developer | PHP, Laravel, Vue, React | Portfolio</title>
+  <title>Dejan Vukelić | Fullstack Developer</title>
 </head>
 
 <body>
-  <div id="app"></div>
+  <div id="app">
+    <main class="seo-fallback">
+      <p>Fullstack developer · Belgrade, Serbia</p>
+      <h1>Dejan Vukelić</h1>
+      <p>I build web apps, APIs, and mobile clients, mainly with PHP/Laravel, Vue, and React. Recent work includes radiobox.live, overnight.rs, and neodata.rs.</p>
+
+      <h2>About Me</h2>
+      <p>I'm a fullstack developer from Serbia. I work on web apps, APIs, and integrations, mainly with PHP/Laravel, Vue, and React.</p>
+      <p>I also maintain and extend existing systems, including shop platforms and service integrations.</p>
+      <p>In my free time I like to watch movies, listen to music and play with Raspberry Pi and Orange Pi computer boards creating small projects and services.</p>
+
+      <h2>My Services</h2>
+      <h3>Full Stack Development</h3>
+      <p>Web applications with PHP/Laravel, Vue or React, Next.js, MySQL, and REST APIs.</p>
+      <h3>E-commerce Solutions</h3>
+      <p>Shops with automatic price updates, payment integration, inventory, and catalogs across several product categories.</p>
+      <h3>System Integration</h3>
+      <p>Google Workspace, Microsoft Exchange, payment gateways, and third-party APIs connected to the rest of a business system.</p>
+      <h3>Mobile Applications</h3>
+      <p>iOS and Android apps with live streaming, push notifications, live updates, and offline use.</p>
+
+      <h2>My Skills</h2>
+      <p>Backend: PHP, Laravel, MySQL, Node.js, Redis.</p>
+      <p>Frontend: Vue, React, JavaScript, Next.js, Inertia.js, HTML5, CSS3, Tailwind CSS, Bootstrap, jQuery, Jest Testing, Ionic.</p>
+      <p>Infrastructure: Docker, AWS, DigitalOcean, Hetzner, Oracle Cloud, Cloudflare, Firebase, GitLab, GitHub.</p>
+
+      <h2>Portfolio</h2>
+      <ul>
+        <li><a href="https://neodata.rs">Neodata.rs</a> — E-commerce shop with automatic price updates, a shopping cart, and a catalog across several product categories.</li>
+        <li><a href="https://play.google.com/store/apps/details?id=cc.vesti">Najnovije Vesti Srbija</a> — News aggregation app that brings the latest headlines from major Serbian sources in one place.</li>
+        <li><a href="https://www.sportske.net">Sportske.net</a> — Sports news site with live scores, match updates, player statistics, team rankings, and Varnish caching for busy match days.</li>
+        <li><a href="https://overnight.rs">Overnight.rs</a> — E-commerce shop with automatic price updates, a shopping cart, and a connection to Ananas.rs and other services.</li>
+        <li><a href="https://www.mtel.at">MTEL Austria</a> — Telecommunications website with SIM orders, mobile-device stock, and customer orders.</li>
+        <li><a href="https://www.mtel.global">MTEL GLOBAL</a> — Telecom site for international roaming, calling plans, and corporate offers, with more than one language.</li>
+        <li><a href="https://radiobox.live">RadioBox.live</a> — Online radio directory. Search stations by country, genre, and language, browse a world map, see charts ranked by listener activity, and play live streams.</li>
+        <li><a href="https://play.google.com/store/apps/details?id=rs.rts">Radio Televizija Srbije</a> — Mobile app for Radio Television of Serbia with live TV, news, a program guide, video on demand, and offline downloads.</li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.lkl.app">LKL Live Score Notifications</a> — Live scores, player statistics, team standings, and push notifications for the Lithuanian Basketball League.</li>
+        <li><a href="https://www.dunavtelevizija.rs">Dunav Televizija</a> — Website for Dunav Televizija with live TV, program schedules, news, and a video archive.</li>
+        <li><a href="https://play.google.com/store/apps/details?id=io.mediaworks.android.insajder">Insajder.net</a> — News app for Insajder.net with a news feed, push notifications, offline reading, sharing, and comments.</li>
+        <li><a href="https://play.google.com/store/apps/details?id=io.mediaworks.android.satmedia">SAT HUB</a> — News app with video, image galleries, and breaking news alerts.</li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.betsafe.lkl">Betsafe-LKL Basketball App</a> — LKL basketball app with live scores, odds, match predictions, and player statistics.</li>
+        <li><a href="https://play.google.com/store/apps/details?id=io.appworks.corkcity">Cork City FC</a> — Club app for Cork City FC with live match updates, player profiles, fixtures, tickets, and highlights.</li>
+        <li><a href="https://drive.google.com/file/d/1SSk1exVLmHu1y8exOsaCL15RkknzhoeK/view">McDonald's Promotional Game</a> — Promotional games inside the McDonald's app. Players finish a short game and get a coupon.</li>
+      </ul>
+
+      <h2>Experience</h2>
+      <h3>Fullstack Developer, DEVTECH - group.one</h3>
+      <p>Jun 2024 – present. I work at Devtech on the group.one hosting customer portal. The portal covers shared hosting, VPS, and one-click app installs.</p>
+      <h3>React Developer, Levi9 | HQO</h3>
+      <p>Dec 2023 – May 2024. I led frontend work on a smart home app that talks to Ecobee thermostats and Lutron devices.</p>
+      <h3>React / Next.js Developer, Levi9 | Talpa Publishing</h3>
+      <p>Jan 2023 – Oct 2023. I worked on Kijk.nl as a React and Next.js developer.</p>
+      <h3>PHP Software Developer, Levi9 | HQO</h3>
+      <p>Sep 2021 – Dec 2022. I worked on GetOfficeApp for office booking and integrated Google Workspace, Topdesk, and Microsoft Exchange.</p>
+      <h3>PHP Software Developer, Orange Hill Development</h3>
+      <p>Sep 2020 – Sep 2021. I built mtel.at, sportske.net, and mtel.global on PhotonCMS and wrote APIs for mobile apps.</p>
+      <h3>PHP Software Developer, MediaWorks d.o.o.</h3>
+      <p>Apr 2016 – Sep 2020. I developed the MediaWorks platform used by clients such as Radio Television of Serbia.</p>
+
+      <h2>Contact Me</h2>
+      <p>Use the contact form on this page, or reach me on <a href="https://linkedin.com/in/dejan-vukelic/">LinkedIn</a> and <a href="https://github.com/dejanvukelic">GitHub</a>.</p>
+      <p><a href="/Dejan_Vukelic_Resume.pdf">Download resume</a></p>
+    </main>
+  </div>
   <script>
     if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
       navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(function () {})

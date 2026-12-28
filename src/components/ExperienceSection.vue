@@ -9,7 +9,7 @@
 
       <!-- Mobile: stacked -->
       <div class="block md:hidden space-y-5 reveal-on-scroll">
-        <div v-for="job in experience" :key="job.title"
+        <div v-for="job in experience" :key="job.company + job.period"
              class="timeline-content rounded-xl relative pl-6 border-l-2 border-panel-border">
           <div class="font-mono text-green-accent text-xs mb-3">{{ job.period }}</div>
           <h3 class="font-grotesk text-white font-semibold text-base mb-1">{{ job.title }}</h3>
@@ -37,7 +37,7 @@
       <div class="hidden md:block reveal-on-scroll">
         <div class="timeline relative">
           <div class="timeline-item relative mb-12 w-1/2 odd:left-0 odd:pr-10 even:left-1/2 even:pl-10"
-               v-for="job in experience" :key="job.title">
+               v-for="job in experience" :key="job.company + job.period">
             <div class="timeline-content rounded-xl relative">
               <div class="font-mono text-green-accent text-xs mb-3">{{ job.period }}</div>
               <h3 class="font-grotesk text-white font-semibold text-lg mb-1">{{ job.title }}</h3>

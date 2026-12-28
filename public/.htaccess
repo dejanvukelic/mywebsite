@@ -14,10 +14,7 @@ RewriteRule ^ /%1%2 [R=301,L]
 RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
 RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
-# Handle Vue routing (SPA)
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule . /index.html [L]
+# Serve existing files only. Unknown paths should 404.
 
 # Never cache HTML or the kill-switch service worker (avoids stale SW updates)
 <FilesMatch "^(index\.html|sw\.js)$">
@@ -93,4 +90,4 @@ RewriteRule . /index.html [L]
 </IfModule>
 
 # Custom error pages
-ErrorDocument 404 /index.html 
+ErrorDocument 404 /404.html 
