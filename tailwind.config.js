@@ -14,6 +14,7 @@ export default {
             colors: {
                 'site-bg': '#04060f',
                 'indigo-accent': '#6366f1',
+                'indigo-btn': '#4f46e5',
                 'cyan-accent': '#22d3ee',
                 'green-accent': '#10b981',
                 'panel': '#080b18',

@@ -31,21 +31,21 @@
               <span class="text-indigo-accent font-mono text-xs mt-0.5 shrink-0">[01]</span>
               <div>
                 <div class="text-white font-semibold text-sm mb-1">Stack</div>
-                <div class="text-white/40 text-sm">PHP, Laravel, Vue, and React</div>
+                <div class="text-white/60 text-sm">PHP, Laravel, Vue, and React</div>
               </div>
             </div>
             <div class="dark-panel p-4 flex items-start gap-3 rounded-xl">
               <span class="text-cyan-accent font-mono text-xs mt-0.5 shrink-0">[02]</span>
               <div>
                 <div class="text-white font-semibold text-sm mb-1">Work</div>
-                <div class="text-white/40 text-sm">E-commerce shops, hosting portals, and news and sports apps</div>
+                <div class="text-white/60 text-sm">E-commerce shops, hosting portals, and news and sports apps</div>
               </div>
             </div>
             <div class="dark-panel p-4 flex items-start gap-3 rounded-xl">
               <span class="text-green-accent font-mono text-xs mt-0.5 shrink-0">[03]</span>
               <div>
                 <div class="text-white font-semibold text-sm mb-1">Side projects</div>
-                <div class="text-white/40 text-sm">Small projects and services on Raspberry Pi and Orange Pi boards</div>
+                <div class="text-white/60 text-sm">Small projects and services on Raspberry Pi and Orange Pi boards</div>
               </div>
             </div>
           </div>
@@ -58,7 +58,7 @@
               <span class="terminal-dot" style="background:#ff5f57"></span>
               <span class="terminal-dot" style="background:#febc2e"></span>
               <span class="terminal-dot" style="background:#28c840"></span>
-              <span class="font-mono text-white/20 text-xs ml-3">dejan@fullstack ~ </span>
+              <span class="font-mono text-white/60 text-xs ml-3">dejan@fullstack ~ </span>
             </div>
             <div class="terminal-body text-xs sm:text-sm">
               <div><span class="term-prompt">❯ </span><span class="term-cmd">cat about.json</span></div>
@@ -82,17 +82,17 @@
 
       <!-- Current Focus -->
       <div class="reveal-on-scroll">
-        <div class="font-mono text-white/30 text-xs tracking-widest mb-6">// current_focus</div>
+        <div class="font-mono text-white/60 text-xs tracking-widest mb-6">// current_focus</div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="dark-panel p-6 rounded-xl border-t-2" style="border-top-color:#6366f1">
             <h4 class="font-grotesk text-white font-semibold text-lg mb-3">Web Development</h4>
-            <p class="text-white/40 text-sm leading-relaxed">
+            <p class="text-white/60 text-sm leading-relaxed">
               I build Vue and Laravel apps, including the group.one hosting customer portal.
             </p>
           </div>
           <div class="dark-panel p-6 rounded-xl border-t-2" style="border-top-color:#22d3ee">
             <h4 class="font-grotesk text-white font-semibold text-lg mb-3">System Integration</h4>
-            <p class="text-white/40 text-sm leading-relaxed">
+            <p class="text-white/60 text-sm leading-relaxed">
               I connect Google Workspace, Microsoft Exchange, payment gateways, and hosting panels such as
               Plesk and cPanel.
             </p>

@@ -1,7 +1,7 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
-@import './assets/fonts/inter.css';
+@import './assets/fonts/site-fonts.css';
 
 /* ── Base ────────────────────────────────────────────────── */
 html, body {
@@ -164,7 +164,7 @@ section {
 .term-key    { color: #6366f1; }
 .term-str    { color: #22d3ee; }
 .term-num    { color: #f59e0b; }
-.term-comment{ color: rgba(255,255,255,0.3); }
+.term-comment{ color: rgba(255,255,255,0.6); }
 
 /* Typewriter cursor blink */
 .term-cursor {
@@ -291,7 +291,7 @@ section {
     border-color: #6366f1;
     box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
 }
-.form-input::placeholder { color: rgba(255,255,255,0.25); }
+.form-input::placeholder { color: rgba(255,255,255,0.6); }
 
 /* ── Section heading accent line ─────────────────────────── */
 .section-heading {

@@ -1,8 +1,34 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
+function inlineCss() {
+    return {
+        name: 'inline-css',
+        apply: 'build',
+        enforce: 'post',
+        transformIndexHtml: {
+            order: 'post',
+            handler(html, ctx) {
+                if (!ctx.bundle) return html
+
+                let nextHtml = html
+                for (const [fileName, asset] of Object.entries(ctx.bundle)) {
+                    if (asset.type !== 'asset' || !fileName.endsWith('.css')) continue
+
+                    const href = `/${fileName}`
+                    const linkTag = new RegExp(`<link[^>]+href="${href}"[^>]*>`)
+                    nextHtml = nextHtml.replace(linkTag, `<style>${asset.source}</style>`)
+                    delete ctx.bundle[fileName]
+                }
+
+                return nextHtml
+            },
+        },
+    }
+}
+
 export default defineConfig({
-    plugins: [vue()],
+    plugins: [vue(), inlineCss()],
     publicDir: 'public', // Ensure public files are copied
     server: {
         port: 3000,

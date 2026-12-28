@@ -17,7 +17,7 @@
           </div>
           <div class="font-mono text-sm space-y-2">
             <div v-for="(skill, i) in backendSkills" :key="skill.name" class="flex items-center gap-2 group">
-              <span class="text-indigo-accent/50 select-none shrink-0">{{ i === backendSkills.length - 1 ? '└─' : '├─' }}</span>
+              <span class="text-indigo-accent select-none shrink-0">{{ i === backendSkills.length - 1 ? '└─' : '├─' }}</span>
               <span class="text-white/70 group-hover:text-white transition-colors duration-150">{{ skill.name }}</span>
             </div>
           </div>
@@ -31,7 +31,7 @@
           </div>
           <div class="font-mono text-sm space-y-2">
             <div v-for="(skill, i) in frontendSkills" :key="skill.name" class="flex items-center gap-2 group">
-              <span class="text-cyan-accent/50 select-none shrink-0">{{ i === frontendSkills.length - 1 ? '└─' : '├─' }}</span>
+              <span class="text-cyan-accent select-none shrink-0">{{ i === frontendSkills.length - 1 ? '└─' : '├─' }}</span>
               <span class="text-white/70 group-hover:text-white transition-colors duration-150">{{ skill.name }}</span>
             </div>
           </div>
@@ -45,7 +45,7 @@
           </div>
           <div class="font-mono text-sm space-y-2">
             <div v-for="(skill, i) in infrastructureSkills" :key="skill.name" class="flex items-center gap-2 group">
-              <span class="text-green-accent/50 select-none shrink-0">{{ i === infrastructureSkills.length - 1 ? '└─' : '├─' }}</span>
+              <span class="text-green-accent select-none shrink-0">{{ i === infrastructureSkills.length - 1 ? '└─' : '├─' }}</span>
               <span class="text-white/70 group-hover:text-white transition-colors duration-150">{{ skill.name }}</span>
             </div>
           </div>

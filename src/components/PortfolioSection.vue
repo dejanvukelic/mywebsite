@@ -23,11 +23,11 @@
             </div>
 
             <!-- Description -->
-            <p class="text-white/40 text-sm leading-relaxed mb-4 flex-1">{{ project.description }}</p>
+            <p class="text-white/60 text-sm leading-relaxed mb-4 flex-1">{{ project.description }}</p>
 
             <!-- Tech stack -->
             <div class="bg-[#0d1124] border border-panel-border rounded-lg px-3 py-2 mb-4">
-              <span class="font-mono text-white/30 text-xs">tech: </span>
+              <span class="font-mono text-white/60 text-xs">tech: </span>
               <span class="font-mono text-white/50 text-xs break-words">{{ project.tech }}</span>
             </div>
 
@@ -75,16 +75,16 @@ export default defineComponent({
         'Mobile App': 'text-green-accent  border-green-accent/30  bg-green-accent/10',
         'In App Game':'text-indigo-accent border-indigo-accent/30 bg-indigo-accent/10',
       }
-      return map[type] || 'text-white/40 border-white/10'
+      return map[type] || 'text-white/60 border-white/10'
     },
     linkClass(type: PortfolioType): string {
       const map: Record<PortfolioType, string> = {
-        'E-commerce': 'text-indigo-accent/60 hover:text-indigo-accent',
-        'Website':    'text-cyan-accent/60   hover:text-cyan-accent',
-        'Mobile App': 'text-green-accent/60  hover:text-green-accent',
-        'In App Game':'text-indigo-accent/60 hover:text-indigo-accent',
+        'E-commerce': 'text-indigo-accent hover:text-indigo-300',
+        'Website':    'text-cyan-accent   hover:text-cyan-300',
+        'Mobile App': 'text-green-accent  hover:text-green-300',
+        'In App Game':'text-indigo-accent hover:text-indigo-300',
       }
-      return map[type] || 'text-white/40 hover:text-white'
+      return map[type] || 'text-white/60 hover:text-white'
     },
   },
 })

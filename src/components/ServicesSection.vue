@@ -16,11 +16,11 @@
             <h3 class="font-grotesk text-white font-semibold text-lg mb-3 group-hover:text-indigo-accent transition-colors duration-300">
               Full Stack Development
             </h3>
-            <p class="text-white/40 text-sm leading-relaxed">
+            <p class="text-white/60 text-sm leading-relaxed">
               Web applications with PHP/Laravel, Vue or React, Next.js, MySQL, and REST APIs.
             </p>
           </div>
-          <div class="mt-auto font-mono text-indigo-accent/40 text-xs">php artisan make:app</div>
+          <div class="mt-auto font-mono text-indigo-accent text-xs">php artisan make:app</div>
         </div>
 
         <div class="service-card group dark-panel p-7 rounded-xl flex flex-col gap-5 border-t-2"
@@ -30,12 +30,12 @@
             <h3 class="font-grotesk text-white font-semibold text-lg mb-3 group-hover:text-cyan-accent transition-colors duration-300">
               E-commerce Solutions
             </h3>
-            <p class="text-white/40 text-sm leading-relaxed">
+            <p class="text-white/60 text-sm leading-relaxed">
               Shops with automatic price updates, payment integration, inventory, and catalogs across
               several product categories.
             </p>
           </div>
-          <div class="mt-auto font-mono text-cyan-accent/40 text-xs">npm run checkout:init</div>
+          <div class="mt-auto font-mono text-cyan-accent text-xs">npm run checkout:init</div>
         </div>
 
         <div class="service-card group dark-panel p-7 rounded-xl flex flex-col gap-5 border-t-2"
@@ -45,12 +45,12 @@
             <h3 class="font-grotesk text-white font-semibold text-lg mb-3 group-hover:text-green-accent transition-colors duration-300">
               System Integration
             </h3>
-            <p class="text-white/40 text-sm leading-relaxed">
+            <p class="text-white/60 text-sm leading-relaxed">
               Google Workspace, Microsoft Exchange, payment gateways, and third-party APIs connected to
               the rest of a business system.
             </p>
           </div>
-          <div class="mt-auto font-mono text-green-accent/40 text-xs">docker-compose up --build</div>
+          <div class="mt-auto font-mono text-green-accent text-xs">docker-compose up --build</div>
         </div>
 
         <div class="service-card group dark-panel p-7 rounded-xl flex flex-col gap-5 border-t-2"
@@ -60,11 +60,11 @@
             <h3 class="font-grotesk text-white font-semibold text-lg mb-3 group-hover:text-indigo-accent transition-colors duration-300">
               Mobile Applications
             </h3>
-            <p class="text-white/40 text-sm leading-relaxed">
+            <p class="text-white/60 text-sm leading-relaxed">
               iOS and Android apps with live streaming, push notifications, live updates, and offline use.
             </p>
           </div>
-          <div class="mt-auto font-mono text-indigo-accent/40 text-xs">ionic build --prod</div>
+          <div class="mt-auto font-mono text-indigo-accent text-xs">ionic build --prod</div>
         </div>
 
       </div>

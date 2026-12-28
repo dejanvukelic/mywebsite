@@ -14,21 +14,21 @@
           <div class="font-mono text-green-accent text-xs mb-3">{{ job.period }}</div>
           <h3 class="font-grotesk text-white font-semibold text-base mb-1">{{ job.title }}</h3>
           <div class="font-mono text-indigo-accent text-xs mb-4">{{ job.company }}</div>
-          <p class="text-white/40 text-sm leading-relaxed mb-3 break-words">{{ job.description }}</p>
+          <p class="text-white/60 text-sm leading-relaxed mb-3 break-words">{{ job.description }}</p>
           <div v-if="job.details" class="detail-block">
-            <p class="font-mono text-xs text-white/40 break-words"><span class="text-indigo-accent">key: </span>{{ job.details }}</p>
+            <p class="font-mono text-xs text-white/60 break-words"><span class="text-indigo-accent">key: </span>{{ job.details }}</p>
           </div>
           <div v-if="job.responsibilities" class="detail-block cyan">
-            <p class="font-mono text-xs text-white/40 break-words"><span class="text-cyan-accent">resp: </span>{{ job.responsibilities }}</p>
+            <p class="font-mono text-xs text-white/60 break-words"><span class="text-cyan-accent">resp: </span>{{ job.responsibilities }}</p>
           </div>
           <div v-if="job.achievements" class="detail-block green">
-            <p class="font-mono text-xs text-white/40 break-words"><span class="text-green-accent">win: </span>{{ job.achievements }}</p>
+            <p class="font-mono text-xs text-white/60 break-words"><span class="text-green-accent">win: </span>{{ job.achievements }}</p>
           </div>
           <div v-if="job.projects" class="detail-block">
-            <p class="font-mono text-xs text-white/40 break-words"><span class="text-indigo-accent">projects: </span>{{ job.projects }}</p>
+            <p class="font-mono text-xs text-white/60 break-words"><span class="text-indigo-accent">projects: </span>{{ job.projects }}</p>
           </div>
           <div class="detail-block cyan mt-3">
-            <p class="font-mono text-xs text-white/40 break-words"><span class="text-cyan-accent">tech: </span>{{ job.technologies }}</p>
+            <p class="font-mono text-xs text-white/60 break-words"><span class="text-cyan-accent">tech: </span>{{ job.technologies }}</p>
           </div>
         </div>
       </div>
@@ -42,21 +42,21 @@
               <div class="font-mono text-green-accent text-xs mb-3">{{ job.period }}</div>
               <h3 class="font-grotesk text-white font-semibold text-lg mb-1">{{ job.title }}</h3>
               <div class="font-mono text-indigo-accent text-xs mb-4">{{ job.company }}</div>
-              <p class="text-white/40 text-sm leading-relaxed mb-3 break-words">{{ job.description }}</p>
+              <p class="text-white/60 text-sm leading-relaxed mb-3 break-words">{{ job.description }}</p>
               <div v-if="job.details" class="detail-block">
-                <p class="font-mono text-xs text-white/40 break-words"><span class="text-indigo-accent">key: </span>{{ job.details }}</p>
+                <p class="font-mono text-xs text-white/60 break-words"><span class="text-indigo-accent">key: </span>{{ job.details }}</p>
               </div>
               <div v-if="job.responsibilities" class="detail-block cyan">
-                <p class="font-mono text-xs text-white/40 break-words"><span class="text-cyan-accent">resp: </span>{{ job.responsibilities }}</p>
+                <p class="font-mono text-xs text-white/60 break-words"><span class="text-cyan-accent">resp: </span>{{ job.responsibilities }}</p>
               </div>
               <div v-if="job.achievements" class="detail-block green">
-                <p class="font-mono text-xs text-white/40 break-words"><span class="text-green-accent">win: </span>{{ job.achievements }}</p>
+                <p class="font-mono text-xs text-white/60 break-words"><span class="text-green-accent">win: </span>{{ job.achievements }}</p>
               </div>
               <div v-if="job.projects" class="detail-block">
-                <p class="font-mono text-xs text-white/40 break-words"><span class="text-indigo-accent">projects: </span>{{ job.projects }}</p>
+                <p class="font-mono text-xs text-white/60 break-words"><span class="text-indigo-accent">projects: </span>{{ job.projects }}</p>
               </div>
               <div class="detail-block cyan mt-3">
-                <p class="font-mono text-xs text-white/40 break-words"><span class="text-cyan-accent">tech: </span>{{ job.technologies }}</p>
+                <p class="font-mono text-xs text-white/60 break-words"><span class="text-cyan-accent">tech: </span>{{ job.technologies }}</p>
               </div>
             </div>
           </div>
