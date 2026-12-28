@@ -29,22 +29,18 @@ async function purgeLegacyServiceWorker(): Promise<boolean> {
 }
 
 async function bootstrap() {
+  createApp(App).mount('#app')
+
+  const changed = await purgeLegacyServiceWorker()
   if (import.meta.env.DEV) {
-    await purgeLegacyServiceWorker()
-    createApp(App).mount('#app')
     return
   }
 
-  const changed = await purgeLegacyServiceWorker()
   const alreadyPurged = sessionStorage.getItem(SW_PURGE_KEY) === '1'
-
   if (changed && !alreadyPurged) {
     sessionStorage.setItem(SW_PURGE_KEY, '1')
     window.location.reload()
-    return
   }
-
-  createApp(App).mount('#app')
 }
 
 bootstrap()

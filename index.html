@@ -4,6 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script data-cfasync="false">document.documentElement.classList.add('js')</script>
 
   <!-- Favicon Configuration -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
@@ -95,6 +96,9 @@
       min-height: 100vh;
       background: #04060f;
     }
+    html.js .seo-fallback {
+      display: none;
+    }
     .seo-fallback {
       max-width: 48rem;
       margin: 0 auto;
@@ -182,12 +186,12 @@
       <p><a href="/Dejan_Vukelic_Resume.pdf">Download resume</a></p>
     </main>
   </div>
-  <script>
+  <script data-cfasync="false">
     if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
       navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(function () {})
     }
   </script>
-  <script type="module" src="/src/main.ts"></script>
+  <script type="module" src="/src/main.ts" data-cfasync="false"></script>
 </body>
 
 </html>

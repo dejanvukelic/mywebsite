@@ -1,6 +1,23 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
+function keepAppScriptEager() {
+    return {
+        name: 'keep-app-script-eager',
+        transformIndexHtml: {
+            order: 'post',
+            handler(html) {
+                return html.replace(
+                    /<script type="module"([^>]*src="\/assets\/[^"]+\.js"[^>]*)>/g,
+                    (match, attrs) => match.includes('data-cfasync')
+                        ? match
+                        : `<script type="module"${attrs} data-cfasync="false">`
+                )
+            },
+        },
+    }
+}
+
 function inlineCss() {
     return {
         name: 'inline-css',
@@ -28,7 +45,7 @@ function inlineCss() {
 }
 
 export default defineConfig({
-    plugins: [vue(), inlineCss()],
+    plugins: [vue(), inlineCss(), keepAppScriptEager()],
     publicDir: 'public', // Ensure public files are copied
     server: {
         port: 3000,
